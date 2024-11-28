@@ -4,6 +4,7 @@ This _encapsulated_ plugin provides an easy way for you to interject links to yo
 1. Category descriptions
 2. Product descriptions
 3. Articles created using [News Box Manager v3](https://www.zen-cart.com/downloads.php?do=file&id=2264)
+4. EZ-Pages' HTML content (starting with v1.1.0)
 
 The shortcode links are converted (using `zen_href_link`) to actual links when viewed on your site's storefront, making use of whatever formatting you're using for those links.
 
