@@ -30,7 +30,7 @@ Using the Zen Cart demo products as an example:
 - `[zenprod id=1]` creates `<a href="https://example.com/index.php?main_page=product_info&amp;products_id=1">Matrox G200 MMS</a>`.
 - `[zenprod id=1 text="this product"]` creates `<a href="https://example.com/index.php?main_page=product_info&amp;products_id=1">this product</a>`.
 - `[zenprod id=1 href_only=true]` creates `https://example.com/index.php?main_page=product_info&amp;products_id=1`.
-- `[zenprod id=1 use_image=true]` creates `<a href="https://example.com/index.php?main_page=product_info&amplproducts_id=1"><img src="images/matrox/mg200mms.gif" title="Matrox G200 MMS" alt="(image for) Matrox G200 MMS" width="100" height="80"></a>`.
+- `[zenprod id=1 use_image=true]` creates `<a href="https://example.com/index.php?main_page=product_info&amp;products_id=1"><img src="images/matrox/mg200mms.gif" title="Matrox G200 MMS" alt="(image for) Matrox G200 MMS" width="100" height="80"></a>`.
 
 ### `zencat`:  Create a link for a category
 Usage:
